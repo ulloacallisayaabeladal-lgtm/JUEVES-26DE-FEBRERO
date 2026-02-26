@@ -1,0 +1,86 @@
+*{
+    margin: 5px;
+    padding: 5px;
+}
+body{
+    background-color: royalblue;
+}
+.padre{
+    background-color: rosybrown;
+    padding: 7px;
+    width: auto;
+    height: 450px;
+}
+.titulo{
+    background-color: greenyellow;
+}
+.menu{
+    background-color: orange;
+}
+.contenido{
+    background-color: beige;
+    width: auto;
+    height: 320px;
+}
+.pie{
+    background-color: greenyellow;
+}
+.c1{
+    background-color: red;
+    width: 50px;
+    height: 50px;
+    position: fixed;
+    /*top: 50px;*/
+    /*left: 100px;*/
+    bottom: 50px;
+    right: 50px;
+}
+.c2{
+    background-color: yellow;
+    width: 250px;
+    height: 250px;
+    position: absolute;
+    top: 150px;
+    right: 150px;
+    
+}
+.c3{
+    background-color: green;
+    width: 50px;
+    height: 50px;
+    position: relative;
+    top: 50px;
+}
+.c4{
+    background-color: darkcyan;
+    width: 50px;
+    height: 50px;
+    /*position: relative;*/
+    position: sticky;
+    top: 150px;
+    
+}
+.c22{
+    background-color: black;
+    width: 35px;
+    height: 35px;
+    position: absolute;
+    top: 50px;
+    left: 40px;
+}
+.c23{
+    background-color: black;
+    width: 35px;
+    height: 35px;
+    position: absolute;
+    top: 50px;
+    left: 160px;
+}
+.c24{
+    background-color: black;
+    width: 140px;
+    height: 35px;
+    position: absolute;
+    top: 170px;
+    left: 45px;
+}
